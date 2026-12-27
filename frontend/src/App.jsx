@@ -578,8 +578,7 @@ function Feed() {
           {/* Feed Filters */}
           <div className="feed-filters">
             <button className="filter-active">All Posts</button>
-            <button>For You</button>
-            <button>Most Liked</button>
+
           </div>
 
           {/* Loading and Error */}
